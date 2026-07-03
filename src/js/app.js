@@ -1462,7 +1462,7 @@ function addLine(svg, x1, y1, x2, y2, color, dashed = false) {
   line.setAttribute('x2', Math.round(x2));
   line.setAttribute('y2', Math.round(y2));
   line.setAttribute('stroke', color);
-  line.setAttribute('stroke-width', '2');
+  line.setAttribute('stroke-width', '2.5');
   line.setAttribute('stroke-linecap', 'round');
   if (dashed) line.setAttribute('stroke-dasharray', '8 6');
   svg.appendChild(line);
